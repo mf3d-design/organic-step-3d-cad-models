@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f5f5f7" />
+  <meta name="description" content="Compare an STL mesh with the STEP parts made from it: triangles on one side, finished CAD solids with threads, bores and fits on the other. Sample files to download." />
+  <!-- where the ZIP files are: a folder next to this page, or a full address; must end with / -->
+  <meta name="downloads" content="./downloads/" />
+  <title>Mesh to solid · MF3D Lab</title>
+  <script type="module" crossorigin src="./assets/index-B4gdmj6L-2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CPwAFsc5-2.css">
+</head>
+<body>
+  <aside class="lab-panel lab-ui ms-panel" aria-labelledby="ms-name">
+    <span class="hole" aria-hidden="true"></span>
+    <div class="ms-cat" id="cat" role="group" data-t-aria="cat"></div>
+    <div class="ms-pick" id="pick" role="group" data-t-aria="pick"></div>
+    <h2 id="ms-name"></h2>
+    <p class="lead" id="ms-lead"></p>
+    <div class="ms-why" id="ms-why" hidden><h3 data-t="why"></h3><ul id="ms-whys"></ul></div>
+
+    <div class="lab-group">
+      <div class="lab-seg" id="view" role="group" data-t-aria="view">
+        <button type="button" data-v="both" data-t="both"></button><button type="button" data-v="mesh" data-t="mesh"></button><button type="button" data-v="solid" data-t="solid"></button><button type="button" data-v="mold" data-t="mold" hidden></button>
+      </div>
+      <button type="button" class="press ghost small block ms-zoom" id="zoom" aria-pressed="false"><span id="zoom-t"></span></button>
+      <p class="ms-note" id="ms-tris"></p>
+      <p class="ms-note ms-moldnote" id="ms-inside"></p>
+    </div>
+
+    <div class="lab-group ms-dl" id="dl"></div>
+
+    <div class="lab-group ms-switches">
+      <label class="lab-switch"><span data-t="lines"></span><input type="checkbox" id="lines" checked /></label>
+      <label class="lab-switch"><span data-t="dev"></span><input type="checkbox" id="dev" /></label>
+      <div class="ms-scale" id="scale" hidden><i aria-hidden="true"></i><div class="mono"><span>0</span><span id="s-mid"></span><span id="s-max"></span></div><p class="ms-note" data-t="devNote"></p></div>
+    </div>
+
+    <div class="lab-group">
+      <table class="ms-table">
+        <thead><tr><td></td><th scope="col" data-t="mesh"></th><th scope="col" data-t="solid"></th></tr></thead>
+        <tbody>
+          <tr><th scope="row" data-t="tris"></th><td id="c-tri"></td><td>–</td></tr>
+          <tr><th scope="row" data-t="faces"></th><td>–</td><td id="c-face"></td></tr>
+          <tr><th scope="row" data-t="file"></th><td id="c-stl"></td><td id="c-step"></td></tr>
+        </tbody>
+      </table>
+      <p class="ms-acc"><b id="c-acc"></b> <span id="c-acct"></span></p>
+      <p class="ms-note" id="ms-flaw"></p>
+    </div>
+
+  </aside>
+
+  <span class="ms-tag lab-ui lab-glass" id="tag-mesh" data-t="tagMesh"></span><span class="ms-tag lab-ui lab-glass" id="tag-solid" data-t="tagSolid"></span><span class="ms-tag lab-ui lab-glass" id="tag-smooth" data-t="tagSmooth"></span>
+  <div class="ms-split lab-ui" id="split" role="slider" tabindex="0" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="33" data-t-aria="drag"><span class="ms-knob" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+  <div class="ms-split lab-ui" id="split2" role="slider" tabindex="0" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="67" data-t-aria="drag2"><span class="ms-knob" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+  <div class="ms-busy lab-ui" id="busy" role="status" hidden><span class="lab-card"><i aria-hidden="true"></i><span id="busy-t"></span></span></div>
+</body>
+</html>
