@@ -131,12 +131,13 @@ Every ZIP holds STEP files in millimetres and a readme with sizes, open points a
 
 ## License
 
-Free for personal use and testing. You may open, measure and test this file in your own CAD, CAM or simulation software, free of charge.  
-Not allowed: making moulds, tools, parts or products from it, selling anything made from it, or any other commercial use. This also applies to changed versions.  
+Free for personal use and testing. You may open, measure and test this file in your own CAD, CAM or simulation software, and 3D print it for your own private use, free of charge.  
+Not allowed: making moulds or tools from it, selling anything made from it, or any other commercial use. This also applies to changed versions and to 3D prints.  
 Not allowed either: selling, sharing or uploading the file (changed or unchanged), or registering the design as your own.  
 Any other use needs written permission from MF3D Design: info@mf3d-design.com  
 The file is provided as it is, without any warranty.  
-Copyright MF3D Design, https://mf3d-design.com
+Copyright MF3D Design, https://mf3d-design.com  
+This text replaces the older license note inside the ZIP files.
 
 Also in [German](LICENSE_de.txt) and [Chinese](LICENSE_zh.txt).
 

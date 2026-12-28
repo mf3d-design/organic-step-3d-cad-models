@@ -1,6 +1,7 @@
-Kostenlos für den privaten Gebrauch und zum Testen. Sie dürfen diese Datei kostenlos in Ihrer eigenen CAD-, CAM- oder Simulationssoftware öffnen, messen und testen.
-Nicht erlaubt: daraus Formen, Werkzeuge, Teile oder Produkte herzustellen, daraus Hergestelltes zu verkaufen oder die Datei anderweitig gewerblich zu nutzen. Das gilt auch für geänderte Fassungen.
+Kostenlos für den privaten Gebrauch und zum Testen. Sie dürfen diese Datei kostenlos in Ihrer eigenen CAD-, CAM- oder Simulationssoftware öffnen, messen und testen und für Ihren eigenen privaten Gebrauch in 3D drucken.
+Nicht erlaubt: daraus Formen oder Werkzeuge herzustellen, daraus Hergestelltes zu verkaufen oder die Datei anderweitig gewerblich zu nutzen. Das gilt auch für geänderte Fassungen und für 3D-Drucke.
 Ebenfalls nicht erlaubt: die Datei (geändert oder unverändert) zu verkaufen, weiterzugeben oder hochzuladen oder das Design als eigenes anzumelden.
 Jede andere Nutzung braucht eine schriftliche Genehmigung von MF3D Design: info@mf3d-design.com
 Die Datei wird ohne jede Gewährleistung so bereitgestellt, wie sie ist.
 Copyright MF3D Design, https://mf3d-design.com
+Dieser Text ersetzt den älteren Lizenzhinweis in den ZIP-Dateien.
